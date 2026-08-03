@@ -2,10 +2,16 @@
 
 I am a Senior Software Engineer with over 15 years of experience architecting high-performance, scalable distributed systems. I currently build cloud-native microservices and convert blocking legacy services into high-throughput reactive pipelines. 
 
+<div align="center">
+  <img height="150" src="https://github-readme-stats.vercel.app/api?username=sudaredd&show_icons=true&theme=radical" />
+  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudaredd&layout=compact&theme=radical" />
+</div>
+
 ### 🚀 What I'm currently working on
 
 *   **Project StockPickUp:** Architecting an AI-powered stock analysis platform utilizing Java 21, Spring Boot, Spring AI, and Kafka to process and analyze market data.
 *   **High-Scale Data Engineering:** Engineered a custom Cassandra Data Access Layer (DAL) to migrate 45 TB of time-series data, bypassing standard connector bottlenecks by implementing asynchronous partition-based batching.
+*   **High-Throughput Data Consumer:** Configuring a backend Spring Boot data consumer leveraging Java 21 virtual threads, Kafka, and JdbcTemplate to execute high-throughput batch database operations into ComDB2.
 *   **AI-Assisted Development:** Leveraging agentic workflows and tools like Cursor IDE and Claude to accelerate engineering velocity and translate complex SDK architectures into production-ready libraries.
 
 ### 🛠️ Core Technologies
@@ -24,7 +30,7 @@ I am a Senior Software Engineer with over 15 years of experience architecting hi
 
 ### 📈 Open Source & Prototypes
 
-*   **Distributed Trade Service:** Microservices-based trade processing application utilizing Java 17, Reactor, and Kafka.
-*   **Market Data Prototype:** Real-time market data streaming proof-of-concept utilizing RxJava and EHCache.
+*   **[Distributed Trade Service](https://github.com/sudaredd/trade-service):** Microservices-based trade processing application utilizing Java 17, Reactor, and Kafka.
+*   **[Market Data Prototype](https://github.com/sudaredd/marketData):** Real-time market data streaming proof-of-concept utilizing RxJava and EHCache.
 
 📫 **Get in touch:** sudaredd@gmail.com
