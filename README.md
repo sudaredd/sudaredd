@@ -1,23 +1,30 @@
 ## Hi there, I'm Sudarsana Kasireddy 👋
 
-I am a Senior Software Engineer with over 15 years of experience architecting high-performance, scalable distributed systems[cite: 1]. I currently build cloud-native microservices and convert blocking legacy services into high-throughput reactive pipelines[cite: 1]. 
+I am a Senior Software Engineer with over 15 years of experience architecting high-performance, scalable distributed systems. I currently build cloud-native microservices and convert blocking legacy services into high-throughput reactive pipelines. 
 
 ### 🚀 What I'm currently working on
 
-*   **Project StockPickUp:** Architecting an AI-powered stock analysis platform utilizing Java 21, Spring Boot, Spring AI, and Kafka to process and analyze market data[cite: 1].
-*   **High-Scale Data Engineering:** Recently engineered a custom Cassandra Data Access Layer (DAL) to migrate 45 TB of time-series data, bypassing standard connector bottlenecks by implementing asynchronous partition-based batching[cite: 1]. 
-*   **AI-Assisted Development:** Leveraging agentic workflows and tools like Cursor IDE and Claude to accelerate engineering velocity and translate complex SDK architectures into production-ready libraries[cite: 1].
+*   **Project StockPickUp:** Architecting an AI-powered stock analysis platform utilizing Java 21, Spring Boot, Spring AI, and Kafka to process and analyze market data.
+*   **High-Scale Data Engineering:** Engineered a custom Cassandra Data Access Layer (DAL) to migrate 45 TB of time-series data, bypassing standard connector bottlenecks by implementing asynchronous partition-based batching.
+*   **AI-Assisted Development:** Leveraging agentic workflows and tools like Cursor IDE and Claude to accelerate engineering velocity and translate complex SDK architectures into production-ready libraries.
 
 ### 🛠️ Core Technologies
 
-*   **Languages:** Java (8/11/17/21), Python, SQL, PL/SQL[cite: 1]
-*   **Frameworks:** Spring Boot, Spring Cloud, Spring AI, Project Reactor[cite: 1]
-*   **Data & Messaging:** Kafka, Apache Spark, Cassandra, HBase[cite: 1]
-*   **Infrastructure:** AWS, Kubernetes, Docker, Microservices[cite: 1]
+**Languages:**  
+![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![SQL](https://img.shields.io/badge/sql-%23003B57.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+
+**Frameworks:**  
+![Spring Boot](https://img.shields.io/badge/spring-%236DB33F.svg?style=for-the-badge&logo=spring&logoColor=white) ![Spring Cloud](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=for-the-badge&logo=spring&logoColor=white)
+
+**Data & Messaging:**  
+![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-000?style=for-the-badge&logo=apachekafka) ![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=for-the-badge&logo=Apache%20Spark&logoColor=white) ![Cassandra](https://img.shields.io/badge/cassandra-%231287B1.svg?style=for-the-badge&logo=apache-cassandra&logoColor=white)
+
+**Infrastructure:**  
+![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white) ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
 
 ### 📈 Open Source & Prototypes
 
-*   **Distributed Trade Service:** Microservices-based trade processing application utilizing Java 17, Reactor, and Kafka[cite: 1].
-*   **Market Data Prototype:** Real-time market data streaming proof-of-concept utilizing RxJava and EHCache[cite: 1].
+*   **Distributed Trade Service:** Microservices-based trade processing application utilizing Java 17, Reactor, and Kafka.
+*   **Market Data Prototype:** Real-time market data streaming proof-of-concept utilizing RxJava and EHCache.
 
-📫 **Get in touch:** sudaredd@gmail.com[cite: 1]
+📫 **Get in touch:** sudaredd@gmail.com
