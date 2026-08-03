@@ -2,11 +2,6 @@
 
 I am a Senior Software Engineer with over 15 years of experience architecting high-performance, scalable distributed systems. I currently build cloud-native microservices and convert blocking legacy services into high-throughput reactive pipelines. 
 
-<div align="center">
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=sudaredd&show_icons=true&theme=radical" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=sudaredd&layout=compact&theme=radical" />
-</div>
-
 ### 🚀 What I'm currently working on
 
 *   **Project StockPickUp:** Architecting an AI-powered stock analysis platform utilizing Java 21, Spring Boot, Spring AI, and Kafka to process and analyze market data.
